@@ -54,6 +54,7 @@ Software packages
 | DeepChemStable | Mol | [https://github.com/MingCPU/DeepChemStable](https://github.com/MingCPU/DeepChemStable) | 
 | MoleculeNet | Mol,Sol | [https://github.com/deepchem/deepchem](https://github.com/deepchem/deepchem) |
 | dgl-lifesci | Prot | [https://github.com/awslabs/dgl-lifesci](https://github.com/awslabs/dgl-lifesci) | 
+| MatterSeek | Sol | [https://www.yuyaomatterseek.net/](https://www.yuyaomatterseek.net/) |
 | gnina | Prot | [https://github.com/gnina/gnina](https://github.com/gnina/gnina) |
 
 ***
